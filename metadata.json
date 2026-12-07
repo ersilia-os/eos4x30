@@ -48,7 +48,7 @@
     ],
     "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos4x30_v2.sif",
     "Model Size": 1.0,
-    "Environment Size": 5676.0,
+    "Environment Size": 6425.0,
     "Image Size": 5639.95,
     "Computational Performance 1": 38.96,
     "Computational Performance 2": 31.51,
