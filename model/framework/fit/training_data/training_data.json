@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos4x30",
+  "slug": "pmapper-3d",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "3D pharmacophore fingerprint computed from one generated conformer; nothing fitted.",
+      "evidence": "model/framework/code/main.py: molfeat Pharmacophore3D(factory='pmapper'), datamol conformers; Dockerfile pins molfeat 0.9.5; model/checkpoints holds no model files",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
